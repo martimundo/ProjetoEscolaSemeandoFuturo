@@ -76,7 +76,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({
               className="hover:text-brand-yellow transition"
               arial-label="Facebook"
             >
-              <Facebook size={14} />
+              <Facebook size={18} />
             </a>
             <a
               href="https://instagram.com/semeandofuturocotia"
@@ -85,7 +85,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({
               className="hover:text-brand-yellow transition"
               arial-label="Facebook"
             >
-              <Instagram size={14} />
+              <Instagram size={18} />
             </a>
           </div>
         </div>
@@ -126,7 +126,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({
           {/* Menu Mobile */}
           <nav className="hidden md:flex items-center gap-6 lg:gap-8">
             {navLinks.map((link) =>
-              link.path.startsWith("/#") ? (
+              link.path.startsWith("/") ? (
                 // Handle internal hash links from other pages
                 <Link
                   key={link.label}
@@ -163,7 +163,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({
           <button
             className="md:hidden p-2 text-gray-600 hover:text-brand-green transition-colors"
             onClick={toggleMenu}
-            aria-label="Toggle menu"
+            aria-label="Toggle menu" alt="Botao para Menu de navegação"
           >
             {isMenuOpen ? <X size={28} /> : <Menu size={28} />}
           </button>
@@ -177,7 +177,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({
         >
           <nav className="flex flex-col p-4 space-y-4">
             {navLinks.map((link) =>
-              link.path.startsWith("/#") ? (
+              link.path.startsWith("/") ? (
                 <a
                   key={link.label}
                   href={link.path}
@@ -251,7 +251,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({
                   href="https://www.facebook.com/escolasemeandoofuturocotia"
                   target="_blank"
                   className="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-brand-blue transition-colors"
-                  arial-label="Facebook"
+                  arial-label="Icone para acesso ao Facebook" alt="Icone para acesso ao Facebook"
                 >
                   <Facebook size={18} />
                 </a>
@@ -259,7 +259,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({
                   href="https://instagram.com/semeandofuturocotia"
                   target="blank"
                   className="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-green-600 transition-colors"
-                  arial-label="Instagram"
+                  arial-label="Icone para acesso ao Instagram" alt="Icone para acesso ao instagram"
                 >
                   <Instagram size={18} />
                 </a>
@@ -290,7 +290,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({
                 </li>
                 <li>
                   <Link
-                    to="/#metodologia"
+                    to="/metodologia"
                     className="hover:text-brand-yellow transition-colors"
                   >
                     Metodologia

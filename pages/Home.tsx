@@ -98,7 +98,7 @@ export const Home: React.FC = () => {
               <div className="absolute top-0 right-0 -mr-20 -mt-20 w-72 h-72 bg-brand-yellow opacity-20 rounded-full blur-3xl animate-pulse"></div>
               <div className="absolute bottom-0 left-0 -ml-20 -mb-20 w-72 h-72 bg-brand-blue opacity-20 rounded-full blur-3xl animate-pulse"></div>
               <img
-                src="/images/Crianças_Banner.png"
+                src="/images/Crianca_banner_ajustado.png"
                 alt="Crianças aprendendo e brincando"
                 className="relative rounded-3xl shadow-2xl z-10 w-full object-cover transform transition hover:scale-[1.01] duration-500 rounded-full"
               />
@@ -144,7 +144,7 @@ export const Home: React.FC = () => {
       </section>
 
       {/* Seção Metodologia */}
-      <section id="metodologia" className="py-20 bg-gray-50">
+      <section id="" className="py-20 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-3xl lg:text-4xl font-extrabold text-gray-900 mb-4">
@@ -390,13 +390,13 @@ export const Home: React.FC = () => {
 
               <div className="relative z-10 w-full text-center">
                 <div key={currentTestimonial} className="animate-fade-in">
-                  <p className="text-xl md:text-2xl text-gray-700 italic mb-8 font-medium leading-relaxed">
+                  <p className="text-lg md:text-2xl text-gray-700 italic mb-8 font-medium leading-relaxed">
                     "{testimonials[currentTestimonial].text}"
                   </p>
                   <div>
-                    <h4 className="font-bold text-gray-900 text-lg">
+                    <h3 className="font-bold text-gray-900 text-lg">
                       {testimonials[currentTestimonial].author}
-                    </h4>
+                    </h3>
                     <span className="text-brand-green font-medium block mt-1">
                       {testimonials[currentTestimonial].role}
                     </span>
@@ -408,21 +408,21 @@ export const Home: React.FC = () => {
             {/* Controls */}
             <button
               onClick={prevTestimonial}
-              className="absolute top-1/2 -left-4 md:-left-16 transform -translate-y-1/2 bg-white text-gray-400 hover:text-brand-green p-4 rounded-full shadow-lg transition-all hover:scale-110 border border-gray-100 hidden md:flex"
+              className="absolute top-1/2 -left-4 md:-left-16 transform -translate-y-1/2 bg-white text-[#235f5b] hover:text-brand-green p-4 rounded-full shadow-lg transition-all hover:scale-110 border border-gray-100 hidden md:flex"
               aria-label="Botão Anterior"
             >
               <ChevronLeft size={28} />
             </button>
             <button
               onClick={nextTestimonial}
-              className="absolute top-1/2 -right-4 md:-right-16 transform -translate-y-1/2 bg-white text-gray-400 hover:text-brand-green p-4 rounded-full shadow-lg transition-all hover:scale-110 border border-gray-100 hidden md:flex"
+              className="absolute top-1/2 -right-4 md:-right-16 transform -translate-y-1/2 bg-white text-[#235f5b] hover:text-brand-green p-4 rounded-full shadow-lg transition-all hover:scale-110 border border-gray-100 hidden md:flex"
               aria-label="Botão Próximo"
             >
               <ChevronRight size={28} />
             </button>
 
             {/* Mobile Controls / Dots */}
-            <div className="flex justify-center items-center gap-4 mt-8">
+            <div className="flex justify-center items-center gap-8 mt-8">
               <button
                 onClick={prevTestimonial}
                 className="md:hidden p-2 text-gray-400 hover:text-brand-green"
@@ -436,8 +436,8 @@ export const Home: React.FC = () => {
                     onClick={() => setCurrentTestimonial(index)}
                     className={`h-3 rounded-full transition-all duration-300 ${
                       index === currentTestimonial
-                        ? "bg-brand-green w-8"
-                        : "bg-gray-300 w-3 hover:bg-gray-400"
+                        ? "bg-brand-green w-9"
+                        : "bg-[#235f5b] w-3 hover:bg-gray-400"
                     }`}
                     aria-label={`Ir para depoimento ${index + 1}`}
                   />
@@ -469,7 +469,7 @@ export const Home: React.FC = () => {
             href="https://wa.me/5511981948844"
             target="_blank"
             rel="noreferrer"
-            className="inline-block bg-white text-brand-blue px-10 py-4 rounded-full font-bold shadow-lg hover:bg-green-100 transition-colors"
+            className="inline-block bg-white text-brand-green px-10 py-4 rounded-full font-bold shadow-lg hover:bg-green-100 transition-colors"
           >
             Agendar Visita Agora
           </a>
